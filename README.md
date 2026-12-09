@@ -1,6 +1,7 @@
 # Hi, I'm Basavaprabhu 👋
 
 **Java Developer • Full Stack Developer • MCA Student**
+---
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/basavaprabhu-kudenatti/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-00c6ff?style=flat&logo=vercel&logoColor=white)](https://basavaprabhu.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-2c5364?style=flat&logo=readdotcv&logoColor=white)](https://your-resume-link.com)
